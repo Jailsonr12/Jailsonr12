@@ -28,7 +28,11 @@ I work mainly with Java, REST APIs, WebSocket communication, SQL, Git, Docker, a
     <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
   </a>
 
-  <a href="https://www.linkedin.com/in/jailson-r-444324140/" target="_blank">
+  <a href="https://www.linkedin.com/in/jailsonroth/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a> 
+  </a>
+
+  <a href="https://www.jrweb.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/-Portf%C3%B3lio-%2314a37f?style=for-the-badge&logo=googlechrome&logoColor=white" target="_blank">
+  </a>
 </div>
